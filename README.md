@@ -1,5 +1,7 @@
 # Flash Freeze
 
+Flash Freeze development has now been merged to [polar-edge](https://github.com/yeti-robotics/polar-edge), but was initially developed alone by Taran. 
+
 Robot logs, frozen in Drive. A desktop app for YETI Robotics (FRC Team 3506)
 that pulls `.wpilog` files off the roboRIO or the 2027 Systemcore, uploads
 them to the team's Google Workspace shared drive, and makes every log on the
